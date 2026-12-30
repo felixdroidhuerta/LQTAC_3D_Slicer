@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
+{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
 BIEN    64s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Escalar al 75 %, centrar en la cama | Hecho: «Groot» (113 × 94,4 × 135,3 mm).
 BIEN    40s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
 BIEN    59s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover -15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).

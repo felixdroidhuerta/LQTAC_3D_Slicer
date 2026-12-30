@@ -52,7 +52,7 @@ Crea `output\instalador\3D-Slicer-<versión>-instalador.exe`, un solo archivo de
 | Parte | Tamaño | |
 | --- | --- | --- |
 | Programa | 60 MB instalado | Siempre |
-| IA de Slicy | 1,9 GB | Opcional, sin marcar. Se toma de un paquete junto al instalador, de VS Voxi si está en el equipo, o de GitHub cuando se publique |
+| IA de Slicy | 1,9 GB | Opcional, sin marcar. Se toma de un paquete junto al instalador, de VS Voxi si está en el equipo, o de GitHub (publicación `components-v1.0.0`) |
 | Conexión con Claude y Codex | | Opcional. Marcada si se detectan. El permiso se da después en Slicy → Ajustes |
 
 Para llevar la IA a otro equipo sin internet, crea su paquete y copia la carpeta junto al instalador:

@@ -13,6 +13,9 @@ $out = Join-Path $root 'output\instalador'
 $version = [regex]::Match((Get-Content -LiteralPath (Join-Path $root 'Cargo.toml') -Raw), '\[workspace\.package\]\s+version = "([^"]+)"').Groups[1].Value
 New-Item -ItemType Directory -Path $payload, $out -Force | Out-Null
 
+# Sin las rutas de este equipo dentro del ejecutable. Esta variable sustituye a los rustflags de .cargo\config.toml: se repiten aquí.
+$env:CARGO_ENCODED_RUSTFLAGS = @('-C', 'target-feature=+crt-static', "--remap-path-prefix=$env:USERPROFILE=~") -join [char]0x1f
+
 function Invoke-Cargo([string]$Package) {
   Push-Location $root
   # cargo escribe su avance en la salida de errores: solo cuenta el código final.

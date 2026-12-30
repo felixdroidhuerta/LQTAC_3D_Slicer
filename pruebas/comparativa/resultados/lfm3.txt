@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-lfm3"}
+{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"LQTAC_3D_Slicer\\slicy-lfm3"}
 MAL     35s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Escalar al 25 % | Hecho: «Groot» (37,7 × 31,5 × 45,1 mm).
 MAL     32s dale un cuarto de vuelta para que mire a la izquierda |  | Solicita mover el objeto id 2 (Groot) un cuarto de vuelta hacia la izquierda: `(center: false, move_x: -5, mov
 MAL     43s córrelo 15 mm a la izquierda, que está muy pegado |  | Solicito: ¿Desea mover el objeto id 2 («Groot») 15 mm a la izquierda (move_x = -15)? Usaré `slicer_transform` 

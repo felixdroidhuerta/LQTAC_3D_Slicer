@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-lfm3"}
+{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"LQTAC_3D_Slicer\\slicy-lfm3"}
 MAL     38s déjame el muñeco con 9 centímetros de altura | ✓ Adaptar · Altura de capa variable | Altura de capa variable.
 BIEN     1s ponlo de espaldas | ✓ Girar 180° en Z | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
 BIEN     1s arrímalo dos centímetros a la derecha | ✓ Mover 20 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).

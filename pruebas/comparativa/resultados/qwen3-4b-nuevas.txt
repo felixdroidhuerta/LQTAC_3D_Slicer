@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
+{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
 MAL     79s déjame el muñeco con 9 centímetros de altura | ✕ Cambiar ajustes · Altura de capa 9 mm ; ✓ Cambiar ajustes · Altura de capa 0.2 mm | Altura de capa: 0.2 mm (antes 0.2 mm). Hay una parte que no he podido hacer: La altura de capa debe estar entr
 BIEN     1s ponlo de espaldas | ✓ Girar 180° en Z | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
 BIEN     1s arrímalo dos centímetros a la derecha | ✓ Mover 20 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).

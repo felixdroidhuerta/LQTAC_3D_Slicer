@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"Qwen3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy"}
+{"ready":true,"running":false,"model":"Qwen3-1.7B-Q8_0","place":"LQTAC_3D_Slicer\\slicy"}
 BIEN    48s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✕ Dejar en 125,9 mm de alto y 180,4 mm de ancho y 150,7 mm de fondo, escalar al 75 %, centrar en la cama ; ✓ Escalar al 75 %, centrar en la cama | Hecho: «Groot» (113 × 94,4 × 135,3 mm). Hay una parte que no he podido hacer: Usa la escala o una medida, no l
 BIEN    27s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
 MAL     39s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover 15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).

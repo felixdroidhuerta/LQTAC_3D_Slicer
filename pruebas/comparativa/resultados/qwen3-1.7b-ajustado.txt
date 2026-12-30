@@ -1,4 +1,4 @@
-{"ready":true,"running":false,"model":"Qwen3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy"}
+{"ready":true,"running":false,"model":"Qwen3-1.7B-Q8_0","place":"LQTAC_3D_Slicer\\slicy"}
 MAL     90s encoge la figura hasta que se quede en tres cuartos de su tamaño |  | No he sabido cómo hacerlo. Cuéntamelo con otras palabras o elige una de estas opciones.
 BIEN    29s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
 MAL     26s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover 15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).

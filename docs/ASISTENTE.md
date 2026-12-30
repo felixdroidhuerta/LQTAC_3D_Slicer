@@ -61,7 +61,7 @@ La aplicación busca la última publicación `components-vX.Y.Z` en `github.com/
 
 El instalador la ofrece como opción y usa `"3D Slicer.exe" --components-cli=slicy [--components-from=<carpeta>]`, que instala sin ventana y escribe su avance en JSON. La carpeta puede ser un paquete de `build-components.ps1` o la IA de VS Voxi, que se copia: cada aplicación sigue llevando su propio motor. Si se cierra su entrada, para y recoge lo que dejó a medias.
 
-**Pendiente:** publicar el componente (el repositorio es el nombre previsto, sin confirmar). La descarga real desde GitHub no se ha probado.
+El componente se publica con la etiqueta `components-v1.0.0`. El repositorio tiene que ser público: la aplicación y el instalador lo leen sin iniciar sesión.
 
 ## Animaciones
 
