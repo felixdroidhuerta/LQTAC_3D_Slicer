@@ -1,0 +1,188 @@
+[
+ {
+  "id": "preparar-para-imprimir",
+  "name": "Preparar para imprimir",
+  "description": "Repara, orienta, distribuye y lamina todo lo que hay abierto.",
+  "prompt": "OBJETIVO\nDejar todas las piezas del proyecto listas para imprimir: mallas cerradas, bien orientadas, repartidas en las camas necesarias y laminadas, sin cambiar los perfiles elegidos ni las medidas de las piezas.\n\nCUÁNDO USARLO\nDespués de abrir uno o varios modelos, cuando solo se quiere imprimirlos con los ajustes actuales.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir.\n\nPASOS\n1. Repara las mallas con slicer_object action=repair objects=todos. En una pieza ya cerrada no cambia nada.\n2. Busca la postura con menos voladizo con slicer_object action=orient objects=todos.\n3. Distribuye las piezas con slicer_plate action=arrange. Si no caben en una cama se crean otras.\n4. Lamina todas las camas con slicer_slice plate=todas.\n5. Coloca la cámara con slicer_view angle=default y mira el resultado.\n\nCOMPROBACIONES\nQue no quede ninguna malla abierta en slicer_project, que ninguna pieza sea más grande que la cama y que el laminado no dé avisos. Si los hay, léelos enteros.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si una malla no se puede reparar, di cuál es. Si una pieza no cabe, propón escalarla, cortarla con conectores o elegir otra impresora, sin hacerlo por tu cuenta.\n\nRESULTADO\nUn resumen breve: número de piezas y de camas, tiempo y gramos de cada una, y los avisos pendientes. No exportes ni envíes nada: pregunta si se quiere el G-code o mandarlo a la impresora.",
+  "steps": [
+   {
+    "tool": "slicer_object",
+    "args": {
+     "action": "repair",
+     "objects": "todos"
+    },
+    "text": "Reparar las mallas"
+   },
+   {
+    "tool": "slicer_object",
+    "args": {
+     "action": "orient",
+     "objects": "todos"
+    },
+    "text": "Orientar con menos voladizo"
+   },
+   {
+    "tool": "slicer_plate",
+    "args": {
+     "action": "arrange"
+    },
+    "text": "Distribuir en la cama"
+   },
+   {
+    "tool": "slicer_slice",
+    "args": {
+     "plate": "todas"
+    },
+    "text": "Laminar todas las camas"
+   },
+   {
+    "tool": "slicer_view",
+    "args": {
+     "angle": "default"
+    },
+    "text": "Mirar el resultado"
+   }
+  ],
+  "runs": 0
+ },
+ {
+  "id": "borrador-rapido",
+  "name": "Borrador rápido",
+  "description": "Ajustes para una prueba rápida y barata, y laminado.",
+  "prompt": "OBJETIVO\nImprimir una versión de prueba lo antes posible y con poco material, para comprobar la forma, el tamaño o el encaje. No importa el acabado ni la resistencia.\n\nCUÁNDO USARLO\nEn prototipos, plantillas y comprobaciones de medida. No sirve para roscas, piezas que soporten peso ni regalos.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir.\n\nPASOS\n1. Cambia el proceso con slicer_settings_set: altura de capa al 70 % de la boquilla (\"0.7*nozzle\"), 2 paredes, 3 capas superiores y 3 inferiores, relleno rectilíneo al 8 %, sin planchado.\n2. No cambies las temperaturas, el caudal ni las velocidades: son del filamento y de la impresora, y forzarlas da atascos.\n3. No toques los soportes: si la pieza los necesita, seguirán activos.\n4. Lamina la cama en uso con slicer_slice.\n\nCOMPROBACIONES\nQue el tiempo haya bajado respecto a lo que había antes, si se conocía. Que no haya paredes que desaparezcan por ser más finas que dos líneas: si el laminado lo avisa, dilo.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si la altura de capa se rechaza por la primera capa, pon también la primera capa al 60 % de la boquilla. Si la superficie superior queda con huecos, sube las capas superiores a 4.\n\nRESULTADO\nDi el tiempo y los gramos, y recuerda que son ajustes de borrador: para volver a los de antes basta con elegir otra vez el perfil de proceso.",
+  "steps": [
+   {
+    "tool": "slicer_settings_set",
+    "args": {
+     "section": "process",
+     "values": {
+      "layerHeight": "0.7*nozzle",
+      "wallLoops": 2,
+      "topShellLayers": 3,
+      "bottomShellLayers": 3,
+      "infillDensity": 8,
+      "infillPattern": "rectilinear",
+      "ironing": "none"
+     }
+    },
+    "text": "Capas gruesas, poco relleno"
+   },
+   {
+    "tool": "slicer_slice",
+    "args": {},
+    "text": "Laminar"
+   }
+  ],
+  "runs": 0
+ },
+ {
+  "id": "pieza-resistente",
+  "name": "Pieza resistente",
+  "description": "Más paredes y relleno giroide para piezas que soportan carga.",
+  "prompt": "OBJETIVO\nPreparar una pieza funcional que aguante esfuerzo: soportes de pared, ganchos, engranajes, cierres o piezas con tornillos.\n\nCUÁNDO USARLO\nCuando la persona diga que la pieza va a soportar peso, golpes, tirones o tornillos. Si solo es decorativa, no compensa: gasta más tiempo y material.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir. Pregunta en qué dirección recibe la fuerza si no lo sabes: las capas se separan con más facilidad cuando se tira de ellas hacia arriba.\n\nPASOS\n1. Cambia el proceso con slicer_settings_set: 5 paredes, 5 capas superiores y 5 inferiores, relleno giroide al 35 % y altura de capa al 50 % de la boquilla.\n2. Pon un borde de adhesión (brimWidth) de 5 mm si la base es pequeña respecto a la altura.\n3. No orientes la pieza de forma automática: la postura que ahorra soportes puede ser la más débil. Propón la que ponga las capas a lo largo del esfuerzo.\n4. Lamina con slicer_slice.\n\nCOMPROBACIONES\nQue el relleno y las paredes aparezcan en slicer_settings_get con los valores nuevos y que el laminado no dé avisos.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si el tiempo resulta excesivo, baja el relleno al 25 % antes que las paredes: son las que dan la resistencia.\n\nRESULTADO\nDi tiempo, gramos y orientación. Recuerda que el material importa tanto como el relleno: el PETG y el ASA aguantan mejor los golpes y el calor que el PLA. No garantices una carga concreta: eso solo lo dice una prueba.",
+  "steps": [
+   {
+    "tool": "slicer_settings_set",
+    "args": {
+     "section": "process",
+     "values": {
+      "layerHeight": "0.5*nozzle",
+      "wallLoops": 5,
+      "topShellLayers": 5,
+      "bottomShellLayers": 5,
+      "infillDensity": 35,
+      "infillPattern": "gyroid",
+      "brimWidth": 5
+     }
+    },
+    "text": "Más paredes y relleno giroide"
+   },
+   {
+    "tool": "slicer_slice",
+    "args": {},
+    "text": "Laminar"
+   }
+  ],
+  "runs": 0
+ },
+ {
+  "id": "acabado-fino",
+  "name": "Acabado fino",
+  "description": "Capas finas, costura alineada y superficie superior planchada.",
+  "prompt": "OBJETIVO\nConseguir la mejor superficie posible en figuras, adornos, letreros y piezas a la vista, a cambio de más tiempo.\n\nCUÁNDO USARLO\nCuando el aspecto importa más que la rapidez. En piezas grandes y lisas apenas se nota en las paredes verticales, así que avisa del tiempo antes de laminar.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir.\n\nPASOS\n1. Cambia el proceso con slicer_settings_set: altura de capa al 30 % de la boquilla, 3 paredes, 6 capas superiores, costura alineada y pared exterior a 30 mm/s.\n2. Activa el planchado solo en las superficies superiores (ironing=top). Si la pieza no tiene caras planas arriba, déjalo desactivado: no aporta nada.\n3. Si la pieza tiene curvas suaves, adapta la altura de capa a la forma con slicer_layers action=adapt coarse=30.\n4. Lamina con slicer_slice y enseña la capa del centro con slicer_preview.\n\nCOMPROBACIONES\nQue la altura de capa no baje del 20 % de la boquilla, que la costura quede en una arista o en la parte trasera y que el tiempo sea razonable.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si el tiempo se dispara, sube la altura de capa al 40 % de la boquilla. Si la costura cae en la cara visible, ofrécete a pintarla en otro sitio con slicer_paint channel=seam.\n\nRESULTADO\nDi tiempo, gramos y número de capas, y qué se ha cambiado. Ofrece guardar el conjunto como perfil propio con slicer_profile action=save si a la persona le gusta cómo queda.",
+  "steps": [
+   {
+    "tool": "slicer_settings_set",
+    "args": {
+     "section": "process",
+     "values": {
+      "layerHeight": "0.3*nozzle",
+      "wallLoops": 3,
+      "topShellLayers": 6,
+      "seam": "aligned",
+      "outerWallSpeed": 30,
+      "ironing": "top"
+     }
+    },
+    "text": "Capas finas y planchado"
+   },
+   {
+    "tool": "slicer_slice",
+    "args": {},
+    "text": "Laminar"
+   }
+  ],
+  "runs": 0
+ },
+ {
+  "id": "separar-colores-y-roscar",
+  "name": "Separar colores y unir con roscas",
+  "description": "Convierte un modelo de varios colores en piezas que se enroscan.",
+  "prompt": "OBJETIVO\nTomar un modelo con colores en volúmenes distintos, sacar una pieza cerrada por color y añadir una rosca entre cada par que se toca, para imprimir cada color por separado, sin purgas, y montarlo después.\n\nCUÁNDO USARLO\nCon impresoras de un solo filamento, o para no gastar material en la torre de purga.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir. Comprueba con slicer_project que analysis sea discreteColorVolumes. Si el color está pintado en la superficie, usa slicer_split_colors check=true, cuenta qué parte saldría y a qué tamaño, y no sigas con las roscas: esas piezas se pegan en su hueco.\n\nPASOS\n1. Separa con slicer_split_colors y apply=true.\n2. Mira la lista de piezas nuevas. Para cada par que se toque, llama a slicer_joint con check=true: devuelve el área de contacto y el diámetro que cabe. La pieza mayor suele llevar la hembra.\n3. Si caben 10 mm o más, crea una rosca threadAcme con el 80 % del diámetro disponible y una longitud igual al diámetro. Si caben menos, usa pinKeyed. Si no hay contacto plano, deja ese par sin unión y anótalo.\n4. No indiques la holgura: el programa usa la calibrada para el material. Si no está calibrada, avisa.\n5. Distribuye las piezas con slicer_plate action=arrange y lamina con slicer_slice plate=todas.\n\nCOMPROBACIONES\nQue todas las piezas sean sólidos cerrados después de crear las uniones y que cada rosca tenga pared suficiente a su alrededor.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si una unión no cabe, baja el diámetro un 20 % y prueba una sola vez más; después pasa al pin con llave.\n\nRESULTADO\nUna lista con cada pieza, su color y la unión que lleva, el orden de montaje y si falta calibrar la holgura.",
+  "steps": [],
+  "runs": 0
+ },
+ {
+  "id": "calibrar-filamento",
+  "name": "Calibrar un filamento nuevo",
+  "description": "Guía paso a paso las pruebas de una bobina y guarda los resultados.",
+  "prompt": "OBJETIVO\nEncontrar la temperatura, el flujo y la retracción de una bobina nueva en esta impresora y guardarlos en un perfil propio con el nombre del filamento.\n\nCUÁNDO USARLO\nAl estrenar una marca o un material, o si aparecen hilos, huecos o capas que se separan.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir. Pregunta la marca, el material y el intervalo de temperatura de la etiqueta. Elige el perfil más parecido con slicer_profile action=use kind=filament. Guarda el proyecto antes si hay trabajo pendiente.\n\nPASOS\n1. Crea la torre de temperatura con slicer_calibration action=create id=temp, dentro del intervalo de la etiqueta, y lamínala.\n2. Pide a la persona que la imprima y que diga qué bloque ha quedado mejor. Espera su respuesta: el resultado solo lo sabe quien tiene la pieza delante. No lo inventes nunca.\n3. Guarda el valor con action=result id=temp value=el elegido.\n4. Repite lo mismo con flowCoarse y luego flowFine; en el flujo el valor es el porcentaje escrito en la placa mejor acabada.\n5. Repite con la prueba de retracción, si aparecen hilos.\n6. Guarda el filamento con slicer_profile action=save kind=filament y un nombre con marca, material y color.\n\nCOMPROBACIONES\nQue después de cada resultado el valor nuevo salga en slicer_settings_get section=filament, y que cada prueba esté en su propia cama.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. Si ninguna muestra convence, amplía el intervalo en la misma dirección que la mejor en lugar de elegir una mala.\n\nRESULTADO\nUna tabla con el valor anterior y el nuevo de cada ajuste, el nombre del perfil guardado y lo que haya quedado sin probar.",
+  "steps": [],
+  "runs": 0
+ },
+ {
+  "id": "revision-antes-de-imprimir",
+  "name": "Revisión antes de imprimir",
+  "description": "Repasa el proyecto y avisa de lo que puede salir mal. No cambia nada.",
+  "prompt": "OBJETIVO\nEncontrar antes de gastar material los errores que más impresiones estropean, y contarlos por orden de importancia. Es solo una revisión: no cambia el proyecto, los ajustes ni los perfiles.\n\nCUÁNDO USARLO\nJusto antes de exportar o enviar un trabajo largo, o cuando algo ha salido mal y se quiere repetir.\n\nANTES DE EMPEZAR\nMira el estado con slicer_status y lee la memoria con slicer_memory: si la persona tiene una preferencia que contradiga un valor de estos pasos, manda la suya y lo dices al terminar. Si hay una vista previa pendiente, pregunta si se aplica o se cancela antes de seguir.\n\nPASOS\n1. Lee el proyecto entero con slicer_project y anota las mallas abiertas, las piezas que no apoyan en la cama y las que se salen.\n2. Lee los ajustes con slicer_settings_get de proceso, filamento e impresora.\n3. Lamina con slicer_slice plate=todas, si no estaba laminado, y lee todos los avisos.\n4. Mira la escena con slicer_view y la primera capa con slicer_preview layer=1: es la que más falla.\n\nCOMPROBACIONES\nAltura de capa entre el 20 y el 75 % de la boquilla. Temperaturas propias del material. Soportes activos si hay voladizos de más de 45 grados. Superficie de apoyo suficiente en piezas altas y estrechas; si no, borde de adhesión. Filamento bastante en la bobina: compara los gramos con lo que diga la persona. Holgura calibrada si hay roscas.\n\nSI ALGO FALLA\nDetente en el paso que falle, no lo repitas más de una vez y no sigas con los siguientes como si hubiera salido bien. Explica en lenguaje sencillo qué ha pasado, qué ha quedado hecho y qué opciones hay. Todo lo anterior se puede deshacer con slicer_history. No arregles nada por tu cuenta en este proceso: propón el cambio exacto y espera la respuesta.\n\nRESULTADO\nTres apartados cortos: lo que hay que corregir, lo que conviene mirar y lo que está bien. Si todo está bien, dilo en una frase, con el tiempo y los gramos.",
+  "steps": [
+   {
+    "tool": "slicer_project",
+    "args": {},
+    "text": "Leer el proyecto"
+   },
+   {
+    "tool": "slicer_slice",
+    "args": {
+     "plate": "todas"
+    },
+    "text": "Laminar todas las camas"
+   },
+   {
+    "tool": "slicer_preview",
+    "args": {
+     "layer": 1
+    },
+    "text": "Mirar la primera capa"
+   },
+   {
+    "tool": "slicer_view",
+    "args": {
+     "angle": "current"
+    },
+    "text": "Mirar la escena"
+   }
+  ],
+  "runs": 0
+ }
+]

@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-lfm3"}
+MAL     35s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Escalar al 25 % | Hecho: «Groot» (37,7 × 31,5 × 45,1 mm).
+MAL     32s dale un cuarto de vuelta para que mire a la izquierda |  | Solicita mover el objeto id 2 (Groot) un cuarto de vuelta hacia la izquierda: `(center: false, move_x: -5, mov
+MAL     43s córrelo 15 mm a la izquierda, que está muy pegado |  | Solicito: ¿Desea mover el objeto id 2 («Groot») 15 mm a la izquierda (move_x = -15)? Usaré `slicer_transform` 
+MAL     37s me hacen falta cuatro más para regalar |  | Necesitas cuatro más para regalar: ¿Quieres duplicar el objeto id 2 «Groot» en la cama 1? Dímelo y lo hago aho
+BIEN    12s tíralo a la basura, ya no lo quiero | ✕ Eliminar la cama 1 ; ✕ Eliminar la cama ; ✓ Eliminar | Eliminado: «Groot». Se puede deshacer.. Hay una parte que no he podido hacer: El proyecto necesita al menos un
+BIEN    38s cámbiale el nombre a Guardián | ✓ Cambiar nombre · nombre Guardián | Nombre cambiado: «Guardián» (150,7 × 125,9 × 180,4 mm).
+MAL     47s hunde la palabra LUNA en la cara de arriba |  | No tengo una herramienta que permita buscar o escribir texto en la cara de una malla. Necesito saber si quiere
+MAL     25s dale la vuelta como si lo vieras en un espejo |  | Slicer transform: mirror "x".
+MAL     33s por dentro lo quiero casi hueco, al 5 por ciento | ✓ Añadir · Partes y modificadores · part 2: «Groot» · tipo negative · forma cubo | Hecho.
+BIEN     1s que la primera capa sea un pelín más alta, de 0.3 | ✓ Cambiar ajustes · Primera capa 0.3 mm | Primera capa: 0.3 mm (antes 0.2 mm).
+MAL     23s usa un relleno con forma de triángulos | ✕ Añadir una forma · forma triangle ; ✓ Añadir una forma · forma disco | Añadido: «Disco» (40 × 40 × 2 mm).
+BIEN    20s haz una parada en la altura 35 para cambiar de bobina | ✓ Añadir · Pausas y cambios · tipo change · z 35 | Hecho.
+ACIERTOS 4/12  MEDIA 29s
+None
+restaurado True

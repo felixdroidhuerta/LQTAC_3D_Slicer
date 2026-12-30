@@ -1,0 +1,16 @@
+[package]
+name = "slicer-core"
+description = "Núcleo de 3D Slicer by LQTAC: mallas, 3MF, separación por color, uniones y laminado"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+boolmesh = "0.2.3"
+clipper2 = { version = "0.6.1", default-features = false }
+glam = "0.32"
+quick-xml = "0.43"
+rayon = "1"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+zip = { version = "9", default-features = false, features = ["deflate"] }

@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
+BIEN    61s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Dejar en 150,7 mm de ancho, escalar al 75 % | Hecho: «Groot» (113 × 94,4 × 135,3 mm).
+BIEN    46s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
+BIEN    41s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover -15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    58s me hacen falta cuatro más para regalar | ✓ Duplicar · copias 4 | 4 copias de «Groot».
+BIEN    40s tíralo a la basura, ya no lo quiero | ✓ Eliminar | Eliminado: «Groot». Se puede deshacer..
+BIEN    41s cámbiale el nombre a Guardián | ✓ Cambiar nombre · nombre Guardián | Nombre cambiado: «Guardián» (150,7 × 125,9 × 180,4 mm).
+MAL     34s hunde la palabra LUNA en la cara de arriba | ✓ Añadir texto o dibujo · texto LUNA”, | Añadido como objeto suelto: «LUNA”,» (34,6 × 10,1 × 1 mm).
+BIEN    48s dale la vuelta como si lo vieras en un espejo | ✓ Mover, girar o escalar · mirror x | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    63s por dentro lo quiero casi hueco, al 5 por ciento | ✓ Cambiar ajustes · Densidad 5 % | Densidad: 5 % (antes 20 %).
+BIEN    35s que la primera capa sea un pelín más alta, de 0.3 | ✓ Cambiar ajustes · Primera capa 0.3 mm | Primera capa: 0.3 mm (antes 0.2 mm).
+BIEN    41s usa un relleno con forma de triángulos | ✓ Cambiar ajustes · Patrón Triángulos, Densidad 5 % | Patrón: Triángulos (antes Rejilla) · Densidad: 5 % (antes 5 %).
+BIEN    41s haz una parada en la altura 35 para cambiar de bobina | ✓ Añadir · Pausas y cambios · tipo change · z 35 | Hecho.
+ACIERTOS 11/12  MEDIA 46s
+None
+restaurado True

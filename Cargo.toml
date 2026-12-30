@@ -1,0 +1,43 @@
+[workspace]
+resolver = "2"
+members = ["crates/slicer-core", "crates/printer-link", "src-tauri", "installer"]
+# El instalador necesita antes el programa: lo compila build/build-installer.ps1.
+default-members = ["crates/slicer-core", "crates/printer-link", "src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+# Sin optimizar, la geometría es inusable: se optimizan el núcleo y sus librerías de cálculo.
+# El resto (Tauri) queda sin optimizar para que compile rápido.
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+[profile.dev.package."*"]
+opt-level = 0
+debug = false
+[profile.dev.package.boolmesh]
+opt-level = 3
+[profile.dev.package.glam]
+opt-level = 3
+[profile.dev.package.clipper2]
+opt-level = 3
+[profile.dev.package.clipper2c-sys]
+opt-level = 3
+[profile.dev.package.quick-xml]
+opt-level = 3
+[profile.dev.package.zip]
+opt-level = 3
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+[profile.dev.package.rayon]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+
+[profile.release.package.instalar-3d-slicer]
+opt-level = "s"

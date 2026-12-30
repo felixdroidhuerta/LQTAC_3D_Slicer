@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"Qwen3-4B-Q4_K_M","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-4b\\descarga\\modulo"}
+BIEN    70s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Escalar al 75 %, centrar en la cama | Hecho: «Groot» (113 × 94,4 × 135,3 mm).
+BIEN    44s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
+BIEN    40s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover -15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+MAL     78s (preguntó) me hacen falta cuatro más para regalar | ✕ Cambiar ajustes · Brim 5 mm, Soportes No | De acuerdo, lo dejo como está.
+BIEN    38s tíralo a la basura, ya no lo quiero | ✓ Eliminar | Eliminado: «Groot». Se puede deshacer..
+BIEN    40s cámbiale el nombre a Guardián | ✓ Cambiar nombre · nombre Guardián | Nombre cambiado: «Guardián» (150,7 × 125,9 × 180,4 mm).
+MAL     58s hunde la palabra LUNA en la cara de arriba | ✕ Añadir texto o dibujo · fondo -5 · effect engraved · face top · tamaño 20 · texto LUNA ; ✕ Añadir texto o dibujo · fondo -10 · effect engraved · face top · tamaño 20 · texto LUNA | No he podido hacerlo, y no he cambiado nada. El relieve debe medir entre 0,05 y 200 mm. Prueba a decírmelo de 
+BIEN    33s dale la vuelta como si lo vieras en un espejo | ✓ Mover, girar o escalar · mirror x | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+MAL     57s por dentro lo quiero casi hueco, al 5 por ciento | ✕ Partes y modificadores · tipo negative · part 2 · forma cubo | No he podido hacerlo, y no he cambiado nada. «Groot» no tiene la parte «2». Tiene: 1 «Groot». Prueba a decírme
+BIEN     1s que la primera capa sea un pelín más alta, de 0.3 | ✓ Cambiar ajustes · Primera capa 0.3 mm | Primera capa: 0.3 mm (antes 0.2 mm).
+MAL     33s usa un relleno con forma de triángulos | ✓ Cambiar ajustes · Densidad 20 % | Densidad: 20 % (antes 20 %).
+BIEN    37s haz una parada en la altura 35 para cambiar de bobina | ✓ Añadir · Pausas y cambios · tipo change · z 35 | Hecho.
+ACIERTOS 8/12  MEDIA 44s
+None
+restaurado True

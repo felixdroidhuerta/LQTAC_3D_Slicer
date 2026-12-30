@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-lfm3"}
+BIEN    35s encoge la figura hasta que se quede en tres cuartos de su tamaño | ✓ Escalar al 75 % | Hecho: «Groot» (113 × 94,4 × 135,3 mm).
+MAL     54s dale un cuarto de vuelta para que mire a la izquierda |  | No he sabido cómo hacerlo. Cuéntamelo con otras palabras o elige una de estas opciones.
+BIEN    31s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover -15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+MAL     55s me hacen falta cuatro más para regalar | ✓ Añadir una forma · forma cubo · alto 180.4 · ancho 125.9 · fondo 150.7 ; ✓ Duplicar la cama 1 | Añadido: «Cubo» (125,9 × 150,7 × 180,4 mm). Cama 1 duplicada con todo lo que tenía.
+BIEN    26s tíralo a la basura, ya no lo quiero | ✓ Eliminar | Eliminado: «Groot». Se puede deshacer..
+BIEN    28s cámbiale el nombre a Guardián | ✓ Cambiar nombre · nombre Guardián | Nombre cambiado: «Guardián» (150,7 × 125,9 × 180,4 mm).
+BIEN    23s hunde la palabra LUNA en la cara de arriba | ✓ Añadir texto o dibujo · face top · texto LUNA · effect raised | Añadido sobre «Groot»: «Groot» (150,7 × 125,9 × 181,4 mm).
+BIEN    27s dale la vuelta como si lo vieras en un espejo | ✓ Mover, girar o escalar · mirror x | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+MAL     36s por dentro lo quiero casi hueco, al 5 por ciento | ✓ Añadir · Partes y modificadores · part 2 · tipo negative · forma cubo | Hecho.
+MAL     34s que la primera capa sea un pelín más alta, de 0.3 | ✓ Cambiar ajustes · Altura de capa 0.3 mm | Altura de capa: 0.3 mm (antes 0.2 mm).
+MAL     44s usa un relleno con forma de triángulos | ✕ Añadir una forma · forma triangle ; ✓ Añadir una forma · forma disco | Añadido: «Disco» (40 × 40 × 2 mm).
+BIEN    43s haz una parada en la altura 35 para cambiar de bobina | ✓ Añadir · Pausas y cambios · tipo pause · z 35 | Hecho.
+ACIERTOS 7/12  MEDIA 36s
+None
+restaurado True

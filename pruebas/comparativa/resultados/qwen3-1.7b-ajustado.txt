@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"Qwen3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy"}
+MAL     90s encoge la figura hasta que se quede en tres cuartos de su tamaño |  | No he sabido cómo hacerlo. Cuéntamelo con otras palabras o elige una de estas opciones.
+BIEN    29s dale un cuarto de vuelta para que mire a la izquierda | ✓ Girar 90° en Z | Hecho: «Groot» (125,9 × 150,7 × 180,4 mm).
+MAL     26s córrelo 15 mm a la izquierda, que está muy pegado | ✓ Mover 15 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+MAL     37s me hacen falta cuatro más para regalar | ✓ Añadir una cama | Cama 2 añadida.
+BIEN    70s tíralo a la basura, ya no lo quiero | ✓ Eliminar · copias 1 | Eliminado: «Groot». Se puede deshacer..
+BIEN    29s cámbiale el nombre a Guardián | ✓ Cambiar nombre · nombre Guardián | Nombre cambiado: «Guardián» (150,7 × 125,9 × 180,4 mm).
+BIEN    20s hunde la palabra LUNA en la cara de arriba | ✓ Añadir texto o dibujo · fondo 0.2 · effect engraved · face top · tamaño 10 · texto LUNA | Añadido sobre «Groot»: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    25s dale la vuelta como si lo vieras en un espejo | ✓ Mover, girar o escalar · mirror y | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    30s por dentro lo quiero casi hueco, al 5 por ciento | ✓ Cambiar ajustes · Densidad 5 % | Densidad: 5 % (antes 20 %).
+BIEN     1s que la primera capa sea un pelín más alta, de 0.3 | ✓ Cambiar ajustes · Primera capa 0.3 mm | Primera capa: 0.3 mm (antes 0.2 mm).
+MAL     24s usa un relleno con forma de triángulos | ✓ Añadir una forma · forma anillo · fondo 150.7 · alto 125.9 · ancho 180.4 | Añadido: «Toro» (180,4 × 150,7 × 125,9 mm).
+BIEN    26s haz una parada en la altura 35 para cambiar de bobina | ✓ Añadir · Pausas y cambios · tipo pause · z 35 | Hecho.
+ACIERTOS 8/12  MEDIA 34s
+None
+restaurado True

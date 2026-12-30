@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#29495a"/><stop offset="1" stop-color="#08131f"/></radialGradient>
+    <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#e1f3f5"/><stop offset=".3" stop-color="#547789"/><stop offset=".65" stop-color="#193646"/><stop offset="1" stop-color="#8eb2ba"/></linearGradient>
+    <linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#c6fff7"/><stop offset=".32" stop-color="#4bebdc"/><stop offset=".7" stop-color="#078da1"/><stop offset="1" stop-color="#03566e"/></linearGradient>
+    <linearGradient id="amber" x2="1" y2="1"><stop stop-color="#fff0bb"/><stop offset=".32" stop-color="#ffc166"/><stop offset=".7" stop-color="#da7728"/><stop offset="1" stop-color="#843e20"/></linearGradient>
+    <linearGradient id="letter" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e4f0f3"/><stop offset="1" stop-color="#92acb9"/></linearGradient>
+    <filter id="shade"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="500" height="128" rx="22" fill="url(#bg)" stroke="#658a99" stroke-opacity=".4"/>
+  <g transform="translate(13 7) scale(.9)">
+    <circle cx="66" cy="69" r="48" fill="#000" opacity=".55" filter="url(#shade)"/>
+    <circle cx="64" cy="63" r="48" fill="url(#metal)" stroke="#b6dce0" stroke-width="1.5"/>
+    <circle cx="64" cy="63" r="42" fill="#0d2430" stroke="#294d5c" stroke-width="2"/>
+    <path d="M65 27a37 37 0 0 0-35 48c4 13 13 22 25 25l10-17c-9 0-17-7-17-18 0-11 7-19 17-20Z" transform="translate(0 3)" fill="#003d48"/>
+    <path d="M63 101a37 37 0 0 0 35-48c-4-13-13-22-25-25L63 45c9 0 17 7 17 18 0 11-7 19-17 20Z" transform="translate(0 3)" fill="#713d24"/>
+    <path d="M65 27a37 37 0 0 0-35 48c4 13 13 22 25 25l10-17c-9 0-17-7-17-18 0-11 7-19 17-20Z" fill="url(#cyan)" stroke="#b7fff8" stroke-width="1.5"/>
+    <path d="M63 101a37 37 0 0 0 35-48c-4-13-13-22-25-25L63 45c9 0 17 7 17 18 0 11-7 19-17 20Z" fill="url(#amber)" stroke="#ffe2a1" stroke-width="1.5"/>
+    <path d="M34 52q8-20 27-22m33 44q-7 18-27 21" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="64" cy="64" r="12" fill="#081925" stroke="#73919a" stroke-width="2"/>
+  </g>
+  <text x="129" y="81" fill="#020b13" opacity=".75" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6">3D Slicer</text>
+  <text x="128" y="78" fill="url(#letter)" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6">3D <tspan fill="url(#cyan)">Slicer</tspan></text>
+</svg>

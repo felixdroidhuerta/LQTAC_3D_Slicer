@@ -1,0 +1,16 @@
+{"ready":true,"running":false,"model":"LFM3-1.7B-Q8_0","place":"C:\\Users\\Félix Huerta\\Documents\\LQTAC_3D_Slicer\\slicy-lfm3"}
+MAL     38s déjame el muñeco con 9 centímetros de altura | ✓ Adaptar · Altura de capa variable | Altura de capa variable.
+BIEN     1s ponlo de espaldas | ✓ Girar 180° en Z | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN     1s arrímalo dos centímetros a la derecha | ✓ Mover 20 mm en X | Hecho: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    34s hazme un par de clones de esta figura | ✓ Duplicar · copias 2 | 2 copias de «Groot»: «Groot» (150,7 × 125,9 × 180,4 mm), «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN    44s bórrame esto de la cama | ✕ Eliminar la cama 1 ; ✓ Eliminar | Eliminado: «Groot». Se puede deshacer.. Hay una parte que no he podido hacer: El proyecto necesita al menos un
+MAL     31s a partir de ahora se llama Thor |  | Thor: ¿Qué cambiaría o quieres hacer con el objeto "Groot" (id 2) ahora? Por ejemplo, renombrarlo, dividirlo, 
+BIEN    17s graba el número 7 en la base | ✓ Añadir texto o dibujo · texto 7 · face bottom · effect engraved | Añadido sobre «Groot»: «Groot» (150,7 × 125,9 × 180,4 mm).
+BIEN     1s dale un patrón de relleno de giroide | ✓ Cambiar ajustes · Patrón Giroide | Patrón: Giroide (antes Rejilla).
+BIEN     1s échale soportes con forma de árbol | ✓ Cambiar ajustes · Tipo Árbol, Soportes En todas partes | Tipo: Árbol (antes Normal) · Soportes: En todas partes (antes No).
+BIEN     1s quiero las paredes más gordas, que sean 5 | ✓ Cambiar ajustes · Paredes 5 | Paredes: 5 (antes 3).
+BIEN    23s necesito meter un imán cuando vaya por 12 mm, que se detenga ahí | ✓ Añadir · Pausas y cambios · tipo pause · z 12 | Hecho.
+BIEN     1s baja la temperatura de la cama a 55 | ✓ Cambiar ajustes · Placa 55 °C | Placa: 55 °C (antes 60 °C).
+ACIERTOS 10/12  MEDIA 16s
+None
+restaurado True

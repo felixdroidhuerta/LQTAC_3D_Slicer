@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Instalar 3D Slicer by LQTAC",
+  "identifier": "com.lqtac.slicer3d.setup",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": { "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost https://api.github.com" }
+  },
+  "bundle": { "active": false, "icon": ["../src-tauri/icons/icon.png", "../src-tauri/icons/icon.ico"] }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "comparativa",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "pruebas/comparativa/panel.py"
+      ],
+      "port": 4517
+    }
+  ]
+}

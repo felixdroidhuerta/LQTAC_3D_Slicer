@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>3D Slicer</title>
+<link rel="stylesheet" href="splash.css">
+<link rel="stylesheet" href="app.css">
+<script src="splash.js" defer></script>
+</head>
+<body>
+<div id="splash" role="status" aria-label="3D Slicer se está abriendo">
+  <div class="sp-dock">
+    <div class="sp-brand">
+      <img class="sp-icon" src="assets/carga/icono.webp" alt="">
+      <div>
+        <div class="sp-name">3D <span>Slicer</span></div>
+        <div class="sp-by">by <span><img src="assets/carga/lqtac.webp" alt="LQTAC"><small>Solutions</small></span></div>
+      </div>
+    </div>
+    <div class="sp-load">
+      <div class="sp-top"><div><strong>Preparando tu espacio de creación</strong><p id="splash-text">Iniciando el motor 3D…</p></div><b id="splash-percent">0%</b></div>
+      <div class="sp-track"><div id="splash-fill"></div></div>
+      <button class="btn" id="splash-close" hidden>Continuar</button>
+    </div>
+  </div>
+</div>
+<div class="app">
+  <header class="top">
+    <div class="brand"><img src="assets/logo.png" alt=""><span>3D Slicer<small>BY LQTAC</small></span></div>
+    <nav class="menubar" id="menubar"></nav>
+    <span class="grow"></span>
+    <span class="filename" id="filename">Sin título</span>
+    <button class="btn" id="save">Guardar proyecto</button>
+    <button class="btn" id="send" hidden>Enviar…</button>
+    <button class="btn primary" id="slice">Laminar</button>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="prepare" class="active">Preparar</button>
+    <button role="tab" data-tab="preview">Vista previa</button>
+    <button role="tab" data-tab="printer">Impresora y perfiles</button>
+    <button role="tab" data-tab="calib">Calibración</button>
+    <button role="tab" data-tab="link">Conexión</button>
+    <span class="grow"></span><span class="muted" id="plate-info"></span>
+  </nav>
+
+  <div class="workspace">
+    <div class="rail" id="rail" aria-label="Herramientas"></div>
+
+    <aside class="left">
+      <section><h3>Camas <button class="link" id="add-plate">+ Añadir</button></h3><div id="plates"></div></section>
+      <section><h3>Objetos <button class="link" id="add">+ Añadir</button></h3><div id="tree"></div></section>
+      <section><h3>Filamentos</h3><div id="palette"></div></section>
+      <section id="diagnosis"><h3>Diagnóstico</h3><div id="report"></div></section>
+    </aside>
+
+    <main class="center">
+      <div class="viewport" id="viewport">
+        <div class="pendingbar" id="pending" hidden>
+          <span><b id="pending-title"></b> · vista previa, el modelo aún no ha cambiado</span>
+          <button class="btn" id="cancel">Cancelar</button><button class="btn amber" id="commit">Aplicar</button>
+        </div>
+        <div class="floatbox" id="tool-panel" hidden></div>
+        <div class="empty" id="empty">
+          <img src="assets/slicy/saludo.webp" alt="Slicy">
+          <h2>Abre un modelo para empezar</h2>
+          <p>Arrastra aquí un archivo STL, 3MF, STEP, OBJ, AMF o DRC, o un G-code para verlo. Si un 3MF tiene varios colores, te ayudo a separarlo en piezas y a unirlas con roscas.</p>
+          <button class="btn primary" id="open-empty">Abrir archivo…</button>
+        </div>
+        <button class="home" id="home" title="Ver todas las camas (Ctrl+0)" aria-label="Ver todas las camas"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8M10 20v-6h4v6"/></svg></button>
+        <div class="viewmodes" id="viewmodes">
+          <button data-mode="plate" class="active">Placa</button><button data-mode="assembly">Montaje</button>
+          <label id="explode-box" hidden>Separar <input type="range" id="explode" min="0" max="60" value="0"></label>
+        </div>
+        <div class="layerbox" id="layerbox" hidden>
+          <output id="layer-top"></output>
+          <input type="range" id="layer" min="0" value="0" aria-label="Capa visible">
+          <label><input type="checkbox" id="single"> Solo esta</label>
+        </div>
+        <div class="legend" id="legend" hidden></div>
+        <div class="events" id="events" hidden></div>
+        <div class="movebox" id="movebox" hidden><input type="range" id="move" min="0" value="0" aria-label="Movimientos de la capa"><output id="move-at"></output></div>
+        <pre class="gcode" id="gcode" hidden></pre>
+        <div class="busy" id="busy" hidden><i></i><span></span></div>
+        <div class="toast" id="toast" role="status"></div>
+      </div>
+      <div class="metrics" id="metrics"></div>
+      <div class="printer-page" id="printer-page" hidden></div>
+      <div class="printer-page" id="calib-page" hidden></div>
+      <div class="printer-page" id="link-page" hidden></div>
+    </main>
+
+    <aside class="right" id="right">
+      <section><h3>Perfiles</h3><div id="profiles"></div></section>
+      <section><h3>Proceso</h3><div class="seg" id="scope" aria-label="Ámbito de los ajustes"></div><div class="seg" id="process-tabs"></div><div id="process"></div></section>
+      <section id="joint-section"><h3>Separación y unión</h3><div id="joint"></div></section>
+    </aside>
+  </div>
+</div>
+<div class="slicy-tip" id="slicy-tip" role="status"><img id="slicy" data-slicy="aviso" src="assets/slicy/saludo.webp" alt=""><div><strong id="slicy-title"></strong><p id="slicy-text"></p></div></div>
+<button class="slicy-fab" id="slicy-open" title="Hablar con Slicy (Ctrl+J)" aria-label="Hablar con Slicy"><img src="assets/logo.png" alt=""></button>
+<aside class="slicy-panel" id="slicy-panel" role="dialog" aria-label="Slicy" hidden></aside>
+<dialog id="dialog"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

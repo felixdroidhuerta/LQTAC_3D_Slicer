@@ -1,0 +1,6 @@
+/target/
+/src-tauri/gen/
+*.gcode
+/slicy/runtime/
+/slicy/models/
+/output/

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 136">
+  <rect width="620" height="136" rx="22" fill="#101b2e"/>
+  <g transform="translate(11 4) scale(.96)">
+    <path d="M30 38 64 19l34 19v39L64 97 30 77Z" fill="none" stroke="#d7e4f0" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m30 38 34 19 34-19M64 57v40" fill="none" stroke="#d7e4f0" stroke-width="5"/>
+    <path d="M30 55c12-10 22-10 34 0s22 10 34 0" fill="none" stroke="#35d4c0" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30 70c12-10 22-10 34 0s22 10 34 0" fill="none" stroke="#ff786b" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="128" y="72" fill="#f2f7fb" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-2">Chroma<tspan fill="#35d4c0">Thread</tspan></text>
+  <text x="130" y="100" fill="#91a8ba" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">SLICER 3D</text>
+</svg>

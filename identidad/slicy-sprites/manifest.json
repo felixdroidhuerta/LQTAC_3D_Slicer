@@ -1,0 +1,121 @@
+{
+  "name": "Slicy",
+  "product": "3D Slicer by LQTAC",
+  "version": "2.0.0",
+  "reference": "referencia-aprobada.png",
+  "format": "PNG RGBA con fondo transparente",
+  "animation": "4 dibujos articulados por estado; 24 fotogramas interpolados a 20 fps; APNG y WebP",
+  "defaultState": "reposo",
+  "states": {
+    "reposo": {
+      "image": "poses/reposo.png",
+      "motion": "respiración, parpadeo y manos",
+      "loop": true,
+      "trigger": "asistente disponible",
+      "frames": "frames/reposo/",
+      "apng": "animations/reposo.png",
+      "webp": "animations/reposo.webp",
+      "sheet": "sheets/reposo.png",
+      "keyframes": "keyframes/reposo/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "saludo": {
+      "image": "poses/saludo.png",
+      "motion": "saludo con brazo y expresión",
+      "loop": false,
+      "trigger": "apertura o bienvenida",
+      "frames": "frames/saludo/",
+      "apng": "animations/saludo.png",
+      "webp": "animations/saludo.webp",
+      "sheet": "sheets/saludo.png",
+      "keyframes": "keyframes/saludo/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "pensando": {
+      "image": "poses/pensando.png",
+      "motion": "mano al hocico y mirada reflexiva",
+      "loop": true,
+      "trigger": "análisis o espera de respuesta",
+      "frames": "frames/pensando/",
+      "apng": "animations/pensando.png",
+      "webp": "animations/pensando.webp",
+      "sheet": "sheets/pensando.png",
+      "keyframes": "keyframes/pensando/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "explicando": {
+      "image": "poses/explicando.png",
+      "motion": "gestos de brazos y manos",
+      "loop": true,
+      "trigger": "guía o propuesta",
+      "frames": "frames/explicando/",
+      "apng": "animations/explicando.png",
+      "webp": "animations/explicando.webp",
+      "sheet": "sheets/explicando.png",
+      "keyframes": "keyframes/explicando/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "procesando": {
+      "image": "poses/procesando.png",
+      "motion": "manos junto al núcleo y expresión concentrada",
+      "loop": true,
+      "trigger": "operación en curso",
+      "frames": "frames/procesando/",
+      "apng": "animations/procesando.png",
+      "webp": "animations/procesando.webp",
+      "sheet": "sheets/procesando.png",
+      "keyframes": "keyframes/procesando/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "exito": {
+      "image": "poses/exito.png",
+      "motion": "brazos elevados y alegría",
+      "loop": false,
+      "trigger": "operación completada",
+      "frames": "frames/exito/",
+      "apng": "animations/exito.png",
+      "webp": "animations/exito.webp",
+      "sheet": "sheets/exito.png",
+      "keyframes": "keyframes/exito/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "aviso": {
+      "image": "poses/aviso.png",
+      "motion": "palma de advertencia y expresión alerta",
+      "loop": true,
+      "trigger": "validación o riesgo recuperable",
+      "frames": "frames/aviso/",
+      "apng": "animations/aviso.png",
+      "webp": "animations/aviso.webp",
+      "sheet": "sheets/aviso.png",
+      "keyframes": "keyframes/aviso/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    },
+    "error": {
+      "image": "poses/error.png",
+      "motion": "disculpa con gesto y expresión triste",
+      "loop": false,
+      "trigger": "operación fallida",
+      "frames": "frames/error/",
+      "apng": "animations/error.png",
+      "webp": "animations/error.webp",
+      "sheet": "sheets/error.png",
+      "keyframes": "keyframes/error/",
+      "keyframeCount": 4,
+      "frameCount": 24
+    }
+  },
+  "frameSize": [
+    512,
+    512
+  ],
+  "frameCount": 24,
+  "frameDurationMs": 50
+}

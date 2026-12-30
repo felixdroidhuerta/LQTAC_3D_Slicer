@@ -1,0 +1,18 @@
+[package]
+name = "lqtac-3d-slicer"
+description = "3D Slicer by LQTAC"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+# Con el orden original: al conectar Claude no se reordena su configuración.
+serde_json = { version = "1", features = ["preserve_order"] }
+printer-link = { path = "../crates/printer-link" }
+slicer-core = { path = "../crates/slicer-core" }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
